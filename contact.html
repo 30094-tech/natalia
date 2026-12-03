@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | Portfolio ธนวัฒน์ ชาติมนตรี</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="bg-sky-50/40 text-slate-700">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-sky-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-sky-600">ธนวัฒน์ <span class="text-slate-800">Portfolio</span></a>
+      <ul class="hidden md:flex items-center gap-1">
+        <li><a href="index.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition">หน้าแรก</a></li>
+        <li><a href="about.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition">ผลงาน</a></li>
+        <li><a href="activities.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="px-4 py-2 rounded-full text-sm font-medium bg-sky-500 text-white">ติดต่อ</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-sky-600 hover:bg-sky-50" aria-label="เปิดเมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <ul id="mobileMenu" class="hidden md:hidden px-4 pb-4 space-y-1 bg-white border-t border-sky-100">
+      <li><a href="index.html" class="block px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-sky-50">หน้าแรก</a></li>
+      <li><a href="about.html" class="block px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-sky-50">ประวัติส่วนตัว</a></li>
+      <li><a href="projects.html" class="block px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-sky-50">ผลงาน</a></li>
+      <li><a href="activities.html" class="block px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-sky-50">กิจกรรม/เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block px-4 py-2 rounded-lg text-sm font-medium bg-sky-500 text-white">ติดต่อ</a></li>
+    </ul>
+  </header>
+
+  <!-- ================= PAGE TITLE ================= -->
+  <section class="bg-gradient-to-r from-sky-500 to-blue-600 text-white py-12 text-center">
+    <h1 class="text-3xl md:text-4xl font-bold">ติดต่อ</h1>
+    <p class="mt-2 text-sky-50">ยินดีรับฟังทุกข้อเสนอแนะและคำถาม</p>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-10">
+
+    <!-- ช่องทางติดต่อ -->
+    <div class="space-y-6">
+      <div class="bg-white rounded-2xl p-6 shadow-sm">
+        <h2 class="text-xl font-semibold text-sky-600 mb-4">ช่องทางการติดต่อ</h2>
+        <ul class="space-y-4 text-sm">
+          <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-full bg-sky-100 flex items-center justify-center text-xl">✉️</span><div><p class="text-slate-500 text-xs">อีเมล</p><p class="font-medium">thanawat@example.com</p></div></li>
+          <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-full bg-sky-100 flex items-center justify-center text-xl">📞</span><div><p class="text-slate-500 text-xs">เบอร์โทรศัพท์</p><p class="font-medium">08x-xxx-xxxx</p></div></li>
+          <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-full bg-sky-100 flex items-center justify-center text-xl">💬</span><div><p class="text-slate-500 text-xs">Line ID</p><p class="font-medium">@thanawat.dev</p></div></li>
+          <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-full bg-sky-100 flex items-center justify-center text-xl">📸</span><div><p class="text-slate-500 text-xs">Instagram</p><p class="font-medium">@thanawat.dev</p></div></li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 shadow-sm">
+        <h2 class="text-xl font-semibold text-sky-600 mb-4">สแกน QR Code</h2>
+        <div class="grid grid-cols-2 gap-4 text-center text-sm">
+          <div>
+            <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png -->
+            <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=600&q=80" alt="QR Code Line" class="w-full aspect-square object-cover rounded-xl border border-sky-100">
+            <p class="mt-2 font-medium">Line</p>
+          </div>
+          <div>
+            <!-- เปลี่ยนเป็นรูป QR Code Instagram ของคุณ: images/qr-ig.png -->
+            <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=600&q=80" alt="QR Code Instagram" class="w-full aspect-square object-cover rounded-xl border border-sky-100">
+            <p class="mt-2 font-medium">Instagram</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ฟอร์ม -->
+    <div class="bg-white rounded-2xl p-6 shadow-sm self-start">
+      <h2 class="text-xl font-semibold text-sky-600 mb-4">ส่งข้อความถึงฉัน</h2>
+      <form id="contactForm" class="space-y-4">
+        <div>
+          <label for="name" class="block text-sm font-medium mb-1">ชื่อ</label>
+          <input id="name" type="text" required placeholder="ชื่อของคุณ" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-400">
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium mb-1">อีเมล</label>
+          <input id="email" type="email" required placeholder="you@example.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-400">
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium mb-1">ข้อความ</label>
+          <textarea id="message" rows="5" required placeholder="พิมพ์ข้อความของคุณที่นี่..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-400"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-full bg-sky-500 text-white font-semibold hover:bg-sky-600 transition">ส่งข้อความ</button>
+        <p id="formSuccess" class="hidden text-center text-sm text-green-600 bg-green-50 rounded-xl py-3">ขอบคุณครับ ได้รับข้อความของคุณแล้ว จะติดต่อกลับโดยเร็ว</p>
+      </form>
+      <!-- หมายเหตุ: ฟอร์มนี้เป็นเดโม ยังไม่ส่งข้อความจริง ถ้าต้องการให้ส่งอีเมลได้ ให้ใช้บริการอย่าง Formspree หรือ EmailJS -->
+    </div>
+  </section>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="bg-slate-900 text-slate-300 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-sm">
+      <div>
+        <h3 class="text-white font-semibold text-base mb-2">ธนวัฒน์ ชาติมนตรี</h3>
+        <p>Portfolio เพื่อยื่นสมัครเข้าศึกษาต่อระดับมหาวิทยาลัย (TCAS รอบ Portfolio)</p>
+      </div>
+      <div>
+        <h3 class="text-white font-semibold text-base mb-2">เมนู</h3>
+        <ul class="space-y-1">
+          <li><a href="index.html" class="hover:text-sky-400">หน้าแรก</a></li>
+          <li><a href="about.html" class="hover:text-sky-400">ประวัติส่วนตัว</a></li>
+          <li><a href="projects.html" class="hover:text-sky-400">ผลงาน</a></li>
+          <li><a href="activities.html" class="hover:text-sky-400">กิจกรรม/เกียรติบัตร</a></li>
+          <li><a href="contact.html" class="hover:text-sky-400">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-white font-semibold text-base mb-2">ติดต่อ</h3>
+        <p>อีเมล: thanawat@example.com</p>
+        <p>โทร: 08x-xxx-xxxx</p>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 text-center text-xs py-4">© 2026 ธนวัฒน์ ชาติมนตรี. สงวนลิขสิทธิ์.</div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // ฟอร์มติดต่อ (เดโม)
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('formSuccess').classList.remove('hidden');
+      e.target.reset();
+    });
+
+    // รูปสำรองกรณีรูปโหลดไม่ขึ้น
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#e0f2fe"/><text x="50%" y="50%" fill="#0284c7" font-size="28" text-anchor="middle" font-family="sans-serif">รูปภาพ</text></svg>');
+    document.querySelectorAll('img').forEach(img => {
+      const fix = () => { img.onerror = null; img.src = FALLBACK; };
+      img.addEventListener('error', fix);
+      if (img.complete && img.naturalWidth === 0) fix();
+    });
+  </script>
+</body>
+</html>

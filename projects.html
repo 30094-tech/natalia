@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ผลงานและโครงงาน | Portfolio ธนวัฒน์ ชาติมนตรี</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="bg-sky-50/40 text-slate-700">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-sky-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-sky-600">ธนวัฒน์ <span class="text-slate-800">Portfolio</span></a>
+      <ul class="hidden md:flex items-center gap-1">
+        <li><a href="index.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition">หน้าแรก</a></li>
+        <li><a href="about.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="px-4 py-2 rounded-full text-sm font-medium bg-sky-500 text-white">ผลงาน</a></li>
+        <li><a href="activities.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="px-4 py-2 rounded-full text-sm font-medium text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition">ติดต่อ</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-sky-600 hover:bg-sky-50" aria-label="เปิดเมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <ul id="mobileMenu" class="hidden md:hidden px-4 pb-4 space-y-1 bg-white border-t border-sky-100">
+      <li><a href="index.html" class="block px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-sky-50">หน้าแรก</a></li>
+      <li><a href="about.html" class="block px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-sky-50">ประวัติส่วนตัว</a></li>
+      <li><a href="projects.html" class="block px-4 py-2 rounded-lg text-sm font-medium bg-sky-500 text-white">ผลงาน</a></li>
+      <li><a href="activities.html" class="block px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-sky-50">กิจกรรม/เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-sky-50">ติดต่อ</a></li>
+    </ul>
+  </header>
+
+  <!-- ================= PAGE TITLE ================= -->
+  <section class="bg-gradient-to-r from-sky-500 to-blue-600 text-white py-12 text-center">
+    <h1 class="text-3xl md:text-4xl font-bold">ผลงานและโครงงาน</h1>
+    <p class="mt-2 text-sky-50">คลิกที่การ์ดเพื่อดูรายละเอียดเพิ่มเติม</p>
+  </section>
+
+  <!-- ================= FILTER + GRID ================= -->
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <div class="flex flex-wrap justify-center gap-3 mb-10" id="filters">
+      <button data-filter="all" class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-sky-500 text-white">ทั้งหมด</button>
+      <button data-filter="academic" class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-white text-slate-600 hover:bg-sky-50">วิชาการ</button>
+      <button data-filter="creative" class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-white text-slate-600 hover:bg-sky-50">กิจกรรม/สร้างสรรค์</button>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="projectGrid">
+
+      <article class="project-card bg-white rounded-2xl shadow-sm hover:shadow-lg transition overflow-hidden flex flex-col" data-category="academic"
+        data-title="แอปจัดการเวลาเรียน" data-tag="วิชาการ"
+        data-desc="พัฒนาเว็บแอปพลิเคชันช่วยนักเรียนวางแผนการอ่านหนังสือและติดตามความคืบหน้า ใช้ HTML, CSS, JavaScript และ LocalStorage มีผู้ใช้งานจริงกว่า 100 คนในโรงเรียน ได้รับรางวัลชนะเลิศการประกวดโครงงานคอมพิวเตอร์ระดับโรงเรียน">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 1: images/project1.jpg -->
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="แอปจัดการเวลาเรียน" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-medium text-sky-600 bg-sky-50 px-3 py-1 rounded-full">วิชาการ</span>
+          <h3 class="mt-3 font-semibold text-lg text-slate-800">แอปจัดการเวลาเรียน</h3>
+          <p class="mt-1 text-sm text-slate-500 flex-1">เว็บแอปช่วยวางแผนการอ่านหนังสือสำหรับนักเรียน</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-sky-500 text-white text-sm font-medium hover:bg-sky-600 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl shadow-sm hover:shadow-lg transition overflow-hidden flex flex-col" data-category="academic"
+        data-title="โครงงานวิทยาศาสตร์พลังงานสะอาด" data-tag="วิชาการ"
+        data-desc="ศึกษาและทดลองเปรียบเทียบประสิทธิภาพของเซลล์แสงอาทิตย์ขนาดเล็กภายใต้สภาพแสงต่างกัน เก็บข้อมูลมากกว่า 30 ชุดการทดลอง วิเคราะห์ด้วยกราฟและสถิติเบื้องต้น และนำเสนอในงานวันวิทยาศาสตร์ของโรงเรียน">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 2: images/project2.jpg -->
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80" alt="โครงงานวิทยาศาสตร์" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-medium text-sky-600 bg-sky-50 px-3 py-1 rounded-full">วิชาการ</span>
+          <h3 class="mt-3 font-semibold text-lg text-slate-800">โครงงานพลังงานสะอาด</h3>
+          <p class="mt-1 text-sm text-slate-500 flex-1">ทดลองและวิเคราะห์ประสิทธิภาพเซลล์แสงอาทิตย์</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-sky-500 text-white text-sm font-medium hover:bg-sky-600 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl shadow-sm hover:shadow-lg transition overflow-hidden flex flex-col" data-category="academic"
+        data-title="งานวิจัยเรื่องพฤติกรรมการนอนของนักเรียน" data-tag="วิชาการ"
+        data-desc="สำรวจพฤติกรรมการนอนหลับของนักเรียนมัธยมปลาย 200 คน ผ่านแบบสอบถามออนไลน์ วิเคราะห์ความสัมพันธ์กับผลการเรียน สรุปเป็นรายงานฉบับเต็มและเสนอแนวทางปรับตารางเรียนต่อทางโรงเรียน">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 3: images/project3.jpg -->
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80" alt="งานวิจัย" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-medium text-sky-600 bg-sky-50 px-3 py-1 rounded-full">วิชาการ</span>
+          <h3 class="mt-3 font-semibold text-lg text-slate-800">งานวิจัยพฤติกรรมการนอน</h3>
+          <p class="mt-1 text-sm text-slate-500 flex-1">สำรวจและวิเคราะห์ความสัมพันธ์กับผลการเรียน</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-sky-500 text-white text-sm font-medium hover:bg-sky-600 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl shadow-sm hover:shadow-lg transition overflow-hidden flex flex-col" data-category="creative"
+        data-title="โครงการสอนน้องเขียนโปรแกรม" data-tag="กิจกรรม/สร้างสรรค์"
+        data-desc="ริเริ่มและเป็นหัวหน้าโครงการจิตอาสาสอนพื้นฐานการเขียนโปรแกรมด้วย Scratch ให้นักเรียนชั้นประถมจำนวน 40 คน ออกแบบเนื้อหา ชุดกิจกรรม และประเมินผลหลังการอบรม ผู้เรียนพึงพอใจเฉลี่ย 4.8/5">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 4: images/project4.jpg -->
+        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1200&q=80" alt="โครงการจิตอาสา" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-medium text-sky-600 bg-sky-50 px-3 py-1 rounded-full">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-semibold text-lg text-slate-800">สอนน้องเขียนโปรแกรม</h3>
+          <p class="mt-1 text-sm text-slate-500 flex-1">โครงการจิตอาสาสอน Scratch ให้นักเรียนชั้นประถม</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-sky-500 text-white text-sm font-medium hover:bg-sky-600 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl shadow-sm hover:shadow-lg transition overflow-hidden flex flex-col" data-category="creative"
+        data-title="ทีมแฮกกาธอนโรงเรียน" data-tag="กิจกรรม/สร้างสรรค์"
+        data-desc="ร่วมทีม 4 คนแข่งขันแฮกกาธอน 24 ชั่วโมง พัฒนาต้นแบบแอปลดขยะอาหารในโรงอาหาร รับผิดชอบด้านการเขียนโค้ดและการนำเสนอ ได้รับรางวัลรองชนะเลิศอันดับ 1">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 5: images/project5.jpg -->
+        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80" alt="ทีมแฮกกาธอน" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-medium text-sky-600 bg-sky-50 px-3 py-1 rounded-full">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-semibold text-lg text-slate-800">ทีมแฮกกาธอนโรงเรียน</h3>
+          <p class="mt-1 text-sm text-slate-500 flex-1">ต้นแบบแอปลดขยะอาหารในโรงอาหาร</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-sky-500 text-white text-sm font-medium hover:bg-sky-600 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <article class="project-card bg-white rounded-2xl shadow-sm hover:shadow-lg transition overflow-hidden flex flex-col" data-category="creative"
+        data-title="ออกแบบโลโก้และสื่อประชาสัมพันธ์งานกีฬาสี" data-tag="กิจกรรม/สร้างสรรค์"
+        data-desc="ออกแบบโลโก้ โปสเตอร์ และสื่อโซเชียลมีเดียของงานกีฬาสีโรงเรียน ใช้ Canva และ Figma ประสานงานกับฝ่ายต่างๆ และเข้าถึงผู้ชมออนไลน์มากกว่า 5,000 คน">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 6: images/project6.jpg -->
+        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80" alt="งานออกแบบ" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="self-start text-xs font-medium text-sky-600 bg-sky-50 px-3 py-1 rounded-full">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-semibold text-lg text-slate-800">ออกแบบสื่องานกีฬาสี</h3>
+          <p class="mt-1 text-sm text-slate-500 flex-1">โลโก้ โปสเตอร์ และสื่อโซเชียลมีเดีย</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-sky-500 text-white text-sm font-medium hover:bg-sky-600 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= MODAL ================= -->
+  <div id="modal" class="hidden fixed inset-0 z-50 bg-black/60 p-4 overflow-y-auto" role="dialog" aria-modal="true">
+    <div class="relative max-w-3xl mx-auto my-8 bg-white rounded-2xl overflow-hidden shadow-2xl">
+      <button id="modalClose" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-slate-700 text-xl hover:bg-white shadow" aria-label="ปิด">×</button>
+      <img id="modalImg" src="" alt="" class="w-full aspect-video object-cover">
+      <div class="p-6">
+        <span id="modalTag" class="text-xs font-medium text-sky-600 bg-sky-50 px-3 py-1 rounded-full"></span>
+        <h2 id="modalTitle" class="mt-3 text-2xl font-bold text-slate-800"></h2>
+        <p id="modalDesc" class="mt-3 text-slate-600 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="bg-slate-900 text-slate-300 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-sm">
+      <div>
+        <h3 class="text-white font-semibold text-base mb-2">ธนวัฒน์ ชาติมนตรี</h3>
+        <p>Portfolio เพื่อยื่นสมัครเข้าศึกษาต่อระดับมหาวิทยาลัย (TCAS รอบ Portfolio)</p>
+      </div>
+      <div>
+        <h3 class="text-white font-semibold text-base mb-2">เมนู</h3>
+        <ul class="space-y-1">
+          <li><a href="index.html" class="hover:text-sky-400">หน้าแรก</a></li>
+          <li><a href="about.html" class="hover:text-sky-400">ประวัติส่วนตัว</a></li>
+          <li><a href="projects.html" class="hover:text-sky-400">ผลงาน</a></li>
+          <li><a href="activities.html" class="hover:text-sky-400">กิจกรรม/เกียรติบัตร</a></li>
+          <li><a href="contact.html" class="hover:text-sky-400">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-white font-semibold text-base mb-2">ติดต่อ</h3>
+        <p>อีเมล: thanawat@example.com</p>
+        <p>โทร: 08x-xxx-xxxx</p>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 text-center text-xs py-4">© 2026 ธนวัฒน์ ชาติมนตรี. สงวนลิขสิทธิ์.</div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // ----- กรองหมวดหมู่ผลงาน -----
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const f = btn.dataset.filter;
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-sky-500', 'text-white');
+          b.classList.add('bg-white', 'text-slate-600');
+        });
+        btn.classList.add('bg-sky-500', 'text-white');
+        btn.classList.remove('bg-white', 'text-slate-600');
+        cards.forEach(c => {
+          c.classList.toggle('hidden', f !== 'all' && c.dataset.category !== f);
+        });
+      });
+    });
+
+    // ----- Modal รายละเอียดผลงาน -----
+    const modal = document.getElementById('modal');
+    const closeModal = () => { modal.classList.add('hidden'); document.body.classList.remove('overflow-hidden'); };
+    cards.forEach(card => {
+      card.querySelector('.detail-btn').addEventListener('click', () => {
+        document.getElementById('modalImg').src = card.querySelector('img').src;
+        document.getElementById('modalImg').alt = card.dataset.title;
+        document.getElementById('modalTag').textContent = card.dataset.tag;
+        document.getElementById('modalTitle').textContent = card.dataset.title;
+        document.getElementById('modalDesc').textContent = card.dataset.desc;
+        modal.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+      });
+    });
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    // รูปสำรองกรณีรูปโหลดไม่ขึ้น
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#e0f2fe"/><text x="50%" y="50%" fill="#0284c7" font-size="28" text-anchor="middle" font-family="sans-serif">รูปภาพ</text></svg>');
+    document.querySelectorAll('img').forEach(img => {
+      const fix = () => { img.onerror = null; img.src = FALLBACK; };
+      img.addEventListener('error', fix);
+      if (img.complete && img.naturalWidth === 0) fix();
+    });
+  </script>
+</body>
+</html>
